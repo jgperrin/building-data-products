@@ -16,14 +16,19 @@ contract #2ce4  ·  v1.2.0  ·  domain: Customer
 Select role:
 .
 {
-  (X)         Read including PII (email, phone)  |               approval required |Role: customer_read_pii
+  (X)         Read including PII (email, phone)  |               Approval required |Role: customer_read_pii
   
-  ()     Read non-sensitive only        | one-click | Role: customer_read_internal 
+  ()     Read non-sensitive only        | Instant access | Role: customer_read_internal 
 }
 ~~
 {
   .
-  Purpose         | "Churn model for Q3 retention            "
+  Purpose         |{SI
+    Churn model for Q3 retention          
+    .
+      
+    "                                        "
+   }
   
   Intended use    | ^Analytics / Modeling^
   
