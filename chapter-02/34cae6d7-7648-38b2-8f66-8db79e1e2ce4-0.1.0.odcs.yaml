@@ -1,10 +1,10 @@
-apiVersion: "v3.0.2"
+apiVersion: "v3.2.0"
 contractCreatedTs: "2025-05-09T21:34:58.759+00:00"
-dataProduct: ""
+dataProduct: "Customer Data Product"
 description:
-  usage: "DDL upload for contract generation"
-  purpose: "Defines schema based on uploaded DDL"
-  limitations: "None"
+  usage: "Customer information, including addresses, for Climate Quantum subscriber analytics."
+  purpose: "Defines the customer schema served by the Customer Data Product."
+  limitations: "Contains PII. Governed by the roles declared on the output port."
 domain: "Customer"
 id: "34cae6d7-7648-38b2-8f66-8db79e1e2ce4"
 kind: "DataContract"
@@ -104,13 +104,19 @@ schema:
     physicalType: "INT"
 slaProperties: []
 status: "draft"
+support:
+- channel: "#data-products"
+  url: "https://climatequantum.org/support"
+  tool: "slack"
+  scope: "interactive"
 team:
-- description: "Automatically generated"
-  dateIn: "2025-05-09T21:34:58.760Z"
-  email: "jgp@jgp.net"
-  name: "Jean-Georges Perrin"
-  role: "DPO"
-  username: "jgp@jgp.net"
-tenant: "QuantumClimate"
+  name: "Customer Team"
+  description: "Owners of Climate Quantum customer data."
+  members:
+  - dateIn: "2025-05-09"
+    name: "Jean-Georges Perrin"
+    role: "DPO"
+    username: "jgp@climatequantum.org"
+tenant: "ClimateQuantum"
 version: "v0.1.0"
 customProperties: []

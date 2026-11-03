@@ -1,1 +1,52 @@
-Request method 'GET' is not supported
+apiVersion: v1.1.0
+kind: DataProduct
+
+id: 3153baf0-0c77-351d-b10c-a98578e10806
+name: Customer Data Product
+version: v0.1.0
+status: draft
+domain: Customer
+tenant: ClimateQuantum
+
+description:
+  purpose: "Enterprise view of a Climate Quantum customer, including addresses."
+  usage: "Subscriber analytics for the Climate Quantum data marketplace."
+  limitations: "Contains PII. Access is governed by the roles declared in the output contract."
+
+outputPorts:
+  - name: customerTable
+    description: "The Customer, AddressType, and Address tables."
+    type: table
+    version: v0.1.0
+    contractId: 34cae6d7-7648-38b2-8f66-8db79e1e2ce4
+    sbom:
+      - type: external
+        url: https://sbom.climatequantum.org/customer-data-product
+
+managementPorts:
+  - name: discovery
+    content: discoverability
+    type: rest
+    url: https://sidecar.climatequantum.org/customer/discovery
+  - name: observability
+    content: observability
+    type: rest
+    url: https://sidecar.climatequantum.org/customer/observability
+  - name: control
+    content: control
+    type: rest
+    url: https://sidecar.climatequantum.org/customer/control
+
+support:
+  - channel: "#data-products"
+    url: https://climatequantum.org/support
+    tool: slack
+    scope: interactive
+
+team:
+  name: Customer Team
+  members:
+    - username: jgp@climatequantum.org
+      name: Jean-Georges Perrin
+      role: DPO
+      dateIn: "2025-05-09"

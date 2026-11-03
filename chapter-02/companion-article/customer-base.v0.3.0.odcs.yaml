@@ -1,8 +1,8 @@
 # Adding some PII and other flags
 
-apiVersion: "v3.1.0"
+apiVersion: "v3.2.0"
 kind: "DataContract"
-version: "v0.2.0" # [A]
+version: "v0.3.0" # [A]
 status: "active"
 id: "34cae6d7-7648-38b2-8f66-8db79e1e2ce4"
 description:
@@ -45,7 +45,7 @@ schema:
         name: "email"
         physicalName: "email"
         physicalType: "VARCHAR (255)"
-        required: true [F]
+        required: true # [F]
         quality: # [G]
           - metric: nullValues # [H] [I]
             mustBeLessThan: 5
@@ -55,7 +55,7 @@ schema:
             mustBe: 0
             description: "The value must be a valid email, there is no tolerance."
             arguments:
-            pattern: "/^(([^<>()[\]\\.,;:\s@"]+(\.[^<>()[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/"
+              pattern: '/^(([^<>()[\]\\.,;:\s@"]+(\.[^<>()[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/'
       - logicalType: "string"
         name: "phone"
         physicalName: "phone"
@@ -125,10 +125,10 @@ schema:
         physicalType: "INT"
 
 team: # K
-  name: "Customer Team”
+  name: "Customer Team"
   description: "Automatically generated"
   members:
-    - username: "jgp"
+    - username: "jgp@climatequantum.org"
       dateIn: "2025-07-07"
       name: "Jean-Georges Perrin"
       role: "DPO"

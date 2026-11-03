@@ -1,5 +1,5 @@
-apiVersion:kind: "DataContract" # [A]
-apiVersion: "v3.1.0" # [A]
+kind: "DataContract" # [A]
+apiVersion: "v3.2.0" # [A]
 version: "v0.1.0" # [B]
 status: "proposed" # [C]
 id: "34cae6d7-7648-38b2-8f66-8db79e1e2ce4" # [D]

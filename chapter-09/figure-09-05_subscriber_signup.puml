@@ -4,7 +4,6 @@
 
 skinparam sequenceMessageAlign center
 skinparam defaultFontName Helvetica
-skinparam ParticipantPadding 14
 
 participant "Juliette /\nConsumer"    as JM
 participant "Beth /\nMarketplace"     as MP
